@@ -2,8 +2,12 @@ title: Zijun CHEN
 description: Academic homepage of Zijun CHEN, PhD student in Computer Science at HKUST.
 url: "https://zchendg.github.io"
 baseurl: ""
+author: Zijun CHEN
 
 markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 profile:
   name: Zijun CHEN
@@ -17,7 +21,7 @@ profile:
     - label: CV
       url: /assets/Zijun_CHEN_CV.pdf
     - label: Google Scholar
-      url: https://scholar.google.com/scholar?q=Zijun+Chen+HKUST+reinforcement+learning
+      url: https://scholar.google.com/citations?user=byIEd5sAAAAJ
     - label: GitHub
       url: https://github.com/zchendg
   meta:

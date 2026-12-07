@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Home
+image: /assets/profile.jpg
 ---
 
 <!-- Edit this Markdown file for the main homepage content. Profile/sidebar fields live in _config.yml. -->
