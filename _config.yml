@@ -9,6 +9,12 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+defaults:
+  - scope:
+      path: "google2edc1072ef66955f.html"
+    values:
+      sitemap: false
+
 profile:
   name: Zijun CHEN
   role: PhD Student in Computer Science

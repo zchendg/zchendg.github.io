@@ -1,6 +1,5 @@
 ---
 layout: default
-title: Home
 image: /assets/profile.jpg
 ---
 
