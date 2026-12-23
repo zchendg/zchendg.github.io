@@ -15,8 +15,8 @@ My other research interests include [stochastic optimization](#reshuffling) and 
 
 ## News {#news}
 
+- **ICLR 2027** Our papers on [multi-reward RL](#multi-reward) and [robust average-reward RL under weak communication](#weak-communication) were both accepted.
 - **Oct. 2026** Zihan Zhang and I posted a [preprint on the last iterate of random-reshuffling SGD](#reshuffling).
-- **Sep. 2026** Two new preprints cover [multi-reward RL](#multi-reward) and [robust RL under weak communication](#weak-communication).
 - **Jan. 2026** Our [Q-learning preprint](#q-learning) introduces a new contraction principle for average-reward problems.
 - **Nov. 2025** I joined WeBank to work on offline reinforcement learning.
 - **2025** Our paper on [distributionally robust average-reward RL](#robust-rl) appeared at NeurIPS.
@@ -24,6 +24,27 @@ My other research interests include [stochastic optimization](#reshuffling) and 
 {: .news-list}
 
 ## Publications {#publications}
+
+### Optimal Multi-Reward Reinforcement Learning {#multi-reward}
+
+**Zijun Chen**, Zihan Zhang
+
+*ICLR 2027* (accepted) · [arXiv:2609.36486](https://arxiv.org/abs/2609.36486) · [PDF](https://arxiv.org/pdf/2609.36486)
+{: .venue}
+
+Our algorithm learns a near-optimal policy for each of several known reward functions. The number of episodes it needs grows only logarithmically with the number of rewards.
+
+This paper supersedes our earlier manuscript, [Tighter Regret Bounds for Contextual Action-Set Reinforcement Learning](https://arxiv.org/abs/2605.15692v2).
+{: .version-note}
+
+### Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication {#weak-communication}
+
+Chenyu Lu, **Zijun Chen**, Nian Si
+
+*ICLR 2027* (accepted) · [arXiv:2609.32727](https://arxiv.org/abs/2609.32727) · [PDF](https://arxiv.org/pdf/2609.32727)
+{: .venue}
+
+We bound how many samples an agent needs to estimate the optimal robust average reward and learn a near-optimal policy under weak communication.
 
 ### Sample Complexity of Distributionally Robust Average-Reward Reinforcement Learning {#robust-rl}
 
@@ -53,27 +74,6 @@ Our mechanism releases differentially private join counts as a database grows. I
 {: .venue}
 
 For smooth convex problems, we show that the final iterate can match the convergence rate of the averaged iterate up to logarithmic factors, even with large step sizes.
-
-### Optimal Multi-Reward Reinforcement Learning {#multi-reward}
-
-**Zijun Chen**, Zihan Zhang
-
-*Sep. 2026* · [arXiv:2609.36486](https://arxiv.org/abs/2609.36486) · [PDF](https://arxiv.org/pdf/2609.36486)
-{: .venue}
-
-Our algorithm learns a near-optimal policy for each of several known reward functions. The number of episodes it needs grows only logarithmically with the number of rewards.
-
-This paper supersedes our earlier manuscript, [Tighter Regret Bounds for Contextual Action-Set Reinforcement Learning](https://arxiv.org/abs/2605.15692v2).
-{: .version-note}
-
-### Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication {#weak-communication}
-
-Chenyu Lu, **Zijun Chen**, Nian Si
-
-*Sep. 2026* · [arXiv:2609.32727](https://arxiv.org/abs/2609.32727) · [PDF](https://arxiv.org/pdf/2609.32727)
-{: .venue}
-
-We bound how many samples an agent needs to estimate the optimal robust average reward and learn a near-optimal policy under weak communication.
 
 ### Achieving &epsilon;<sup>&minus;2</sup> Dependence for Average-Reward Q-Learning with a New Contraction Principle {#q-learning}
 
