@@ -7,18 +7,13 @@ image: /assets/profile.jpg
 
 ## About Me {#about}
 
-I am a PhD student in Computer Science at the Hong Kong University of Science and Technology (HKUST), advised by [Ke Yi](https://cse.hkust.edu.hk/~yike/) and [Nian Si](https://niansi.people.ust.hk/). I also earned my BSc in Mathematics and Computer Science at HKUST, graduating with First Class Honors.
+I am a Ph.D. candidate in Computer Science and Engineering at the Hong Kong University of Science and Technology (HKUST). I am very fortunate to be advised by [Ke Yi](https://cse.hkust.edu.hk/~yike/) and [Nian Si](https://niansi.people.ust.hk/). I alao work closely with [Zihan Zhang](https://zsubfuncz.github.io/zihanzhang.github.io/). In June 2022, I obtained my BSc in Mathematics and Computer Science at HKUST.
 
-I study **reinforcement learning** and applied probability. How much data does an agent need to make good decisions over the long run, especially when [its simulator differs from the real environment](#robust-rl)? I also study how an agent can [learn policies for several rewards](#multi-reward) from the same interactions.
-
-My other research interests include [stochastic optimization](#reshuffling) and [differential privacy for database queries](#private-joins).
+I have broad interests in **machine learning theory**, including reinforcement learning and online learning. My other research interests include [stochastic optimization](#reshuffling) and [differential privacy for database queries](#private-joins). In the industrial sector, I also have a keen interest in AI infrastructure and inference.
 
 ## News {#news}
 
-- **ICLR 2027** Our papers on [multi-reward RL](#multi-reward) and [robust average-reward RL under weak communication](#weak-communication) were both accepted.
-- **Oct. 2026** Zihan Zhang and I posted a [preprint on the last iterate of random-reshuffling SGD](#reshuffling).
-- **Jan. 2026** Our [Q-learning preprint](#q-learning) introduces a new contraction principle for average-reward problems.
-- **Nov. 2025** I joined WeBank to work on offline reinforcement learning.
+- **ICLR 2027** Two papers on [multi-reward RL](#multi-reward) and [robust average-reward RL under weak communication](#weak-communication) were accepted.
 - **2025** Our paper on [distributionally robust average-reward RL](#robust-rl) appeared at NeurIPS.
 - **2024** Our paper on [differentially private joins](#private-joins) appeared at SIGMOD.
 {: .news-list}
@@ -39,12 +34,10 @@ This paper supersedes our earlier manuscript, [Tighter Regret Bounds for Context
 
 ### Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication {#weak-communication}
 
-Chenyu Lu, **Zijun Chen**, Nian Si
+Chenyu Lu<sup>*</sup>, **Zijun Chen**<sup>*</sup>, Nian Si
 
 *ICLR 2027* (accepted) · [arXiv:2609.32727](https://arxiv.org/abs/2609.32727) · [PDF](https://arxiv.org/pdf/2609.32727)
 {: .venue}
-
-We bound how many samples an agent needs to estimate the optimal robust average reward and learn a near-optimal policy under weak communication.
 
 ### Sample Complexity of Distributionally Robust Average-Reward Reinforcement Learning {#robust-rl}
 
@@ -53,8 +46,6 @@ We bound how many samples an agent needs to estimate the optimal robust average 
 *NeurIPS 2025* · [Proceedings](https://proceedings.neurips.cc/paper_files/paper/2025/hash/7b75da9b61eda40fa35453ee5d077df6-Abstract-Conference.html) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2025/file/7b75da9b61eda40fa35453ee5d077df6-Paper-Conference.pdf) · [arXiv](https://arxiv.org/abs/2505.10007) · [OpenReview](https://openreview.net/forum?id=9Sb7YIHK4e)
 {: .venue}
 
-We show that two approaches, discounting future rewards and anchoring transitions to a reference state, achieve near-optimal sample complexity under uniform ergodicity and small model uncertainty.
-
 ### Continual Observation of Joins under Differential Privacy {#private-joins}
 
 Wei Dong, **Zijun Chen**, Qiyao Luo, Elaine Shi, Ke Yi
@@ -62,7 +53,8 @@ Wei Dong, **Zijun Chen**, Qiyao Luo, Elaine Shi, Ke Yi
 *SIGMOD 2024* · Proceedings of the ACM on Management of Data, 2(3), Article 128 · [DOI](https://doi.org/10.1145/3654931) · [PDF](https://cse.hkust.edu.hk/~yike/DynamicJoinDP.pdf)
 {: .venue}
 
-Our mechanism releases differentially private join counts as a database grows. Its error adapts to observed frequencies, so users need not specify frequency bounds in advance.
+<sup>*</sup> Equal contribution.
+{: .author-note}
 
 ## Preprints {#preprints}
 
@@ -73,16 +65,12 @@ Our mechanism releases differentially private join counts as a database grows. I
 *Oct. 2026* · [arXiv:2610.19444](https://arxiv.org/abs/2610.19444) · [PDF](https://arxiv.org/pdf/2610.19444)
 {: .venue}
 
-For smooth convex problems, we show that the final iterate can match the convergence rate of the averaged iterate up to logarithmic factors, even with large step sizes.
-
 ### Achieving &epsilon;<sup>&minus;2</sup> Dependence for Average-Reward Q-Learning with a New Contraction Principle {#q-learning}
 
 **Zijun Chen**, Zaiwei Chen, Nian Si, Shengbo Wang
 
 *Jan. 2026* · [arXiv:2601.21301](https://arxiv.org/abs/2601.21301) · [PDF](https://arxiv.org/pdf/2601.21301)
 {: .venue}
-
-Under a reachability assumption, we show how adding a chance of staying in the current state makes the Bellman operator contractive in a suitable seminorm.
 
 ## Honors, Awards, and Fellowships {#awards}
 
@@ -95,9 +83,11 @@ Under a reachability assumption, we show how adding a chance of staying in the c
 
 ## Experience {#experience}
 
+### Research Intern on LLM Inference, Huawei Hong Kong Research Center(HKRC)
+
 ### Researcher on Reinforcement Learning, WeBank
 
-*Nov. 2025 - Present*  
+*Nov. 2025 - Step. 2026*  
 Building an offline RL framework for interest rate adjustment using TD3-BC, BCQ, and CQL on 9M historical decision logs. The project includes state/action modeling, reward design, and safety constraints aligned with business requirements.
 
 ### PhD in Computer Science, HKUST
@@ -120,8 +110,7 @@ CGA: 3.938/4.3. First Class Honors; top 5 in the BSc in Mathematics program; top
 
 ### Professional Service
 
-- Reviewer, International Conference on Machine Learning (ICML).
-- Reviewer, International Conference on Data Engineering (ICDE).
+- Reviewer for NeurIPS, ICML, ICLR, ICDE, and AISTATS.
 
 ## Skills and Interests {#skills}
 
