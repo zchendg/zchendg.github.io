@@ -18,6 +18,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 78px;
 }
 
 body {
@@ -93,28 +94,25 @@ a:focus-visible {
 .profile-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
   margin: 22px 0 26px;
 }
 
-.profile-links a,
-.markdown-content h3 + p + p a {
+.profile-links a {
   display: inline-flex;
   align-items: center;
   min-height: 31px;
   border: 1px solid #cdd6df;
   border-radius: 4px;
-  padding: 4px 10px;
+  padding: 5px 6px;
   background: #fff;
   color: var(--link);
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
 }
 
 .profile-links a:hover,
-.profile-links a:focus-visible,
-.markdown-content h3 + p + p a:hover,
-.markdown-content h3 + p + p a:focus-visible {
+.profile-links a:focus-visible {
   border-color: var(--link);
   text-decoration: none;
 }
@@ -135,7 +133,6 @@ a:focus-visible {
   font-size: 13px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 
 .profile-meta dd {
@@ -153,8 +150,8 @@ a:focus-visible {
   display: flex;
   justify-content: flex-end;
   gap: 24px;
-  padding: 0 0 22px;
-  margin-bottom: 8px;
+  padding: 14px 0 16px;
+  margin-top: -14px;
   border-bottom: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
@@ -167,8 +164,8 @@ a:focus-visible {
 }
 
 .markdown-content h2 {
-  margin: 0 0 18px;
-  padding-top: 32px;
+  margin: 30px 0 16px;
+  padding-top: 26px;
   border-top: 1px solid var(--line);
   color: var(--text);
   font-size: 25px;
@@ -178,6 +175,8 @@ a:focus-visible {
 }
 
 .markdown-content h2:first-child {
+  margin-top: 0;
+  border-top: 0;
   padding-top: 24px;
 }
 
@@ -186,6 +185,19 @@ a:focus-visible {
   color: var(--text);
   font-size: 18px;
   line-height: 1.35;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+.markdown-content h2 + h3 {
+  margin-top: 0;
+}
+
+.markdown-content h3:target {
+  color: var(--link-hover);
+  box-shadow: -3px 0 var(--link);
+  padding-left: 10px;
+  margin-left: -10px;
 }
 
 .markdown-content p {
@@ -194,6 +206,36 @@ a:focus-visible {
 
 .markdown-content em {
   color: var(--muted);
+}
+
+.markdown-content h3 + p {
+  margin-bottom: 4px;
+}
+
+.markdown-content .venue,
+.markdown-content .version-note {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.markdown-content .venue em {
+  color: #994916;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.markdown-content .venue a {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.markdown-content .venue + p {
+  font-size: 15px;
+}
+
+.markdown-content .version-note {
+  margin-top: -6px;
 }
 
 .markdown-content ul {
@@ -209,22 +251,21 @@ a:focus-visible {
 .markdown-content .award-list {
   padding-left: 0;
   list-style: none;
-}
-
-.markdown-content .news-list {
   display: grid;
-  gap: 10px;
+  gap: 8px;
 }
 
 .markdown-content .news-list li,
 .markdown-content .award-list li {
   margin-bottom: 0;
+  padding-left: 108px;
 }
 
 .markdown-content .news-list strong,
 .markdown-content .award-list strong {
-  display: inline-block;
-  min-width: 105px;
+  float: left;
+  margin-left: -108px;
+  line-height: 26px;
   color: var(--accent);
   font-size: 14px;
 }
@@ -262,7 +303,17 @@ a:focus-visible {
   font-size: 14px;
 }
 
+@media (max-width: 900px), (max-height: 800px) {
+  .profile {
+    position: static;
+  }
+}
+
 @media (max-width: 900px) {
+  html {
+    scroll-padding-top: 96px;
+  }
+
   .mobile-header {
     position: sticky;
     top: 0;
@@ -279,9 +330,9 @@ a:focus-visible {
 
   .mobile-header nav {
     display: flex;
-    gap: 14px;
-    overflow-x: auto;
-    white-space: nowrap;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    font-size: 14px;
   }
 
   .wordmark {
@@ -297,7 +348,6 @@ a:focus-visible {
   }
 
   .profile {
-    position: static;
     display: grid;
     grid-template-columns: 142px minmax(0, 1fr);
     column-gap: 24px;
@@ -321,29 +371,91 @@ a:focus-visible {
 }
 
 @media (max-width: 620px) {
+  html {
+    scroll-padding-top: 136px;
+  }
+
   .mobile-header {
     align-items: flex-start;
     flex-direction: column;
+    gap: 6px;
+    padding: 10px 17px;
+  }
+
+  .mobile-header nav {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px 8px;
   }
 
   .profile {
-    grid-template-columns: 1fr;
+    grid-template-columns: 90px minmax(0, 1fr);
+    column-gap: 16px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .profile h1 {
+    font-size: 24px;
+  }
+
+  .role {
+    margin-top: 4px;
   }
 
   .portrait {
-    width: 156px;
-    height: 156px;
-    grid-row: auto;
+    width: 90px;
+    height: 90px;
+    margin-bottom: 0;
+  }
+
+  .profile-links {
+    margin: 18px 0;
+  }
+
+  .profile-links a {
+    min-height: 36px;
+  }
+
+  .profile-meta {
+    gap: 8px;
+  }
+
+  .profile-meta div {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    padding-top: 8px;
+  }
+
+  .profile-meta dd {
+    margin: 0;
+  }
+
+  .markdown-content h2:first-child {
+    padding-top: 0;
+  }
+
+  .markdown-content .news-list li,
+  .markdown-content .award-list li {
+    padding-left: 0;
   }
 
   .markdown-content .news-list strong,
   .markdown-content .award-list strong {
     display: block;
-    min-width: 0;
+    float: none;
+    margin-left: 0;
   }
 
   .footer {
     flex-direction: column;
     gap: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }

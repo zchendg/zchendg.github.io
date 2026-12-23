@@ -1,5 +1,5 @@
 title: Zijun CHEN
-description: Academic homepage of Zijun CHEN, PhD student in Computer Science at HKUST.
+description: Zijun Chen is a PhD student in Computer Science at HKUST studying reinforcement learning, applied probability, stochastic optimization, and database privacy.
 url: "https://zchendg.github.io"
 baseurl: ""
 author: Zijun CHEN
@@ -36,7 +36,7 @@ profile:
     - label: Advisors
       value: Prof. Ke Yi and Prof. Nian Si
     - label: Interests
-      value: Reinforcement Learning, Machine Learning Theory, Applied Probability, Game Theory
+      value: Reinforcement learning, applied probability, stochastic optimization, and databases
 
 nav:
   - label: About
@@ -45,6 +45,8 @@ nav:
     url: "#news"
   - label: Publications
     url: "#publications"
+  - label: Preprints
+    url: "#preprints"
   - label: Awards
     url: "#awards"
   - label: Experience

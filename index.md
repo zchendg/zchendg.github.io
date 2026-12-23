@@ -7,37 +7,82 @@ image: /assets/profile.jpg
 
 ## About Me {#about}
 
-I am a PhD student in Computer Science at the Hong Kong University of Science and Technology, advised by Prof. Ke Yi and Prof. Nian Si. My research focuses on reinforcement learning, machine learning theory, applied probability, and game theory.
+I am a PhD student in Computer Science at the Hong Kong University of Science and Technology (HKUST), advised by [Ke Yi](https://cse.hkust.edu.hk/~yike/) and [Nian Si](https://niansi.people.ust.hk/). I also earned my BSc in Mathematics and Computer Science at HKUST, graduating with First Class Honors.
 
-Before my PhD, I received a BSc in Mathematics and Computer Science from HKUST with First Class Honors. I am broadly interested in building theoretically grounded learning algorithms for sequential decision-making problems, with recent work on average-reward reinforcement learning, distributionally robust RL, and privacy-preserving data systems.
+I study **reinforcement learning** and applied probability. How much data does an agent need to make good decisions over the long run, especially when [its simulator differs from the real environment](#robust-rl)? I also study how an agent can [learn policies for several rewards](#multi-reward) from the same interactions.
+
+My other research interests include [stochastic optimization](#reshuffling) and [differential privacy for database queries](#private-joins).
 
 ## News {#news}
 
-- **Jan. 2026** Released a new preprint on average-reward Q-learning with an improved contraction principle.
-- **Nov. 2025** Started as a researcher on reinforcement learning at WeBank.
-- **2025** Our paper on distributionally robust average-reward reinforcement learning was accepted to NeurIPS 2025.
-- **2024** Our paper on continual observation of joins under differential privacy appeared at SIGMOD 2024.
+- **Oct. 2026** Zihan Zhang and I posted a [preprint on the last iterate of random-reshuffling SGD](#reshuffling).
+- **Sep. 2026** Two new preprints cover [multi-reward RL](#multi-reward) and [robust RL under weak communication](#weak-communication).
+- **Jan. 2026** Our [Q-learning preprint](#q-learning) introduces a new contraction principle for average-reward problems.
+- **Nov. 2025** I joined WeBank to work on offline reinforcement learning.
+- **2025** Our paper on [distributionally robust average-reward RL](#robust-rl) appeared at NeurIPS.
+- **2024** Our paper on [differentially private joins](#private-joins) appeared at SIGMOD.
 {: .news-list}
 
-## Publications and Preprints {#publications}
+## Publications {#publications}
 
-### Achieving &epsilon;<sup>-2</sup> Dependence for Average-Reward Q-Learning with a New Contraction Principle
+### Sample Complexity of Distributionally Robust Average-Reward Reinforcement Learning {#robust-rl}
 
-**Zijun Chen**, Zaiwei Chen, Nian Si, Shengbo Wang  
-*arXiv preprint, 2026*  
-[arXiv](https://arxiv.org/abs/2601.21301)
+**Zijun Chen**, Shengbo Wang, Nian Si
 
-### Sample Complexity of Distributionally Robust Average-Reward Reinforcement Learning
+*NeurIPS 2025* · [Proceedings](https://proceedings.neurips.cc/paper_files/paper/2025/hash/7b75da9b61eda40fa35453ee5d077df6-Abstract-Conference.html) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2025/file/7b75da9b61eda40fa35453ee5d077df6-Paper-Conference.pdf) · [arXiv](https://arxiv.org/abs/2505.10007) · [OpenReview](https://openreview.net/forum?id=9Sb7YIHK4e)
+{: .venue}
 
-**Zijun Chen**, Shengbo Wang, Nian Si  
-*Neural Information Processing Systems (NeurIPS), 2025*  
-[OpenReview](https://openreview.net/forum?id=9Sb7YIHK4e) · [arXiv](https://arxiv.org/abs/2505.10007)
+We show that two approaches, discounting future rewards and anchoring transitions to a reference state, achieve near-optimal sample complexity under uniform ergodicity and small model uncertainty.
 
-### Continual Observation of Joins under Differential Privacy
+### Continual Observation of Joins under Differential Privacy {#private-joins}
 
-Wei Dong, **Zijun Chen**, Qiyao Luo, Elaine Shi, Ke Yi  
-*ACM SIGMOD, 2024*  
-[DOI](https://doi.org/10.1145/3654931) · [PDF](https://cse.hkust.edu.hk/~yike/DynamicJoinDP.pdf)
+Wei Dong, **Zijun Chen**, Qiyao Luo, Elaine Shi, Ke Yi
+
+*SIGMOD 2024* · Proceedings of the ACM on Management of Data, 2(3), Article 128 · [DOI](https://doi.org/10.1145/3654931) · [PDF](https://cse.hkust.edu.hk/~yike/DynamicJoinDP.pdf)
+{: .venue}
+
+Our mechanism releases differentially private join counts as a database grows. Its error adapts to observed frequencies, so users need not specify frequency bounds in advance.
+
+## Preprints {#preprints}
+
+### Large-Step Last-Iterate Convergence of Random-Reshuffling Stochastic Gradient Descent {#reshuffling}
+
+**Zijun Chen**, Zihan Zhang
+
+*Oct. 2026* · [arXiv:2610.19444](https://arxiv.org/abs/2610.19444) · [PDF](https://arxiv.org/pdf/2610.19444)
+{: .venue}
+
+For smooth convex problems, we show that the final iterate can match the convergence rate of the averaged iterate up to logarithmic factors, even with large step sizes.
+
+### Optimal Multi-Reward Reinforcement Learning {#multi-reward}
+
+**Zijun Chen**, Zihan Zhang
+
+*Sep. 2026* · [arXiv:2609.36486](https://arxiv.org/abs/2609.36486) · [PDF](https://arxiv.org/pdf/2609.36486)
+{: .venue}
+
+Our algorithm learns a near-optimal policy for each of several known reward functions. The number of episodes it needs grows only logarithmically with the number of rewards.
+
+This paper supersedes our earlier manuscript, [Tighter Regret Bounds for Contextual Action-Set Reinforcement Learning](https://arxiv.org/abs/2605.15692v2).
+{: .version-note}
+
+### Distributionally Robust Average-Reward Reinforcement Learning: Finite-Sample Guarantees under Weak Communication {#weak-communication}
+
+Chenyu Lu, **Zijun Chen**, Nian Si
+
+*Sep. 2026* · [arXiv:2609.32727](https://arxiv.org/abs/2609.32727) · [PDF](https://arxiv.org/pdf/2609.32727)
+{: .venue}
+
+We bound how many samples an agent needs to estimate the optimal robust average reward and learn a near-optimal policy under weak communication.
+
+### Achieving &epsilon;<sup>&minus;2</sup> Dependence for Average-Reward Q-Learning with a New Contraction Principle {#q-learning}
+
+**Zijun Chen**, Zaiwei Chen, Nian Si, Shengbo Wang
+
+*Jan. 2026* · [arXiv:2601.21301](https://arxiv.org/abs/2601.21301) · [PDF](https://arxiv.org/pdf/2601.21301)
+{: .venue}
+
+Under a reachability assumption, we show how adding a chance of staying in the current state makes the Bellman operator contractive in a suitable seminorm.
 
 ## Honors, Awards, and Fellowships {#awards}
 

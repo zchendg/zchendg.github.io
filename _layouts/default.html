@@ -32,6 +32,8 @@
       "Machine Learning Theory",
       "Applied Probability",
       "Game Theory",
+      "Stochastic Optimization",
+      "Databases",
       "Differential Privacy"
     ],
     "sameAs": [
@@ -61,9 +63,7 @@
 
       <div class="profile-links" aria-label="Profile links">
         {% for link in site.profile.links %}
-          {% assign is_external = link.url contains 'http' %}
-          {% assign is_mail = link.url contains 'mailto:' %}
-          <a href="{% if is_external or is_mail %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}"{% if is_external %} target="_blank" rel="noreferrer"{% endif %}>{{ link.label }}</a>
+          <a href="{{ link.url | relative_url | escape }}"{% if link.url contains '://' %} target="_blank" rel="noreferrer"{% endif %}>{{ link.label | escape }}</a>
         {% endfor %}
       </div>
 
@@ -89,12 +89,11 @@
       </article>
 
       <footer class="footer">
-        <span>Last updated <span id="last-updated">{{ site.time | date: "%b %Y" }}</span>.</span>
-        <span>© <span id="year">{{ site.time | date: "%Y" }}</span> {{ site.profile.name }}</span>
+        <span>Last updated {{ site.time | date: "%B %Y" }}.</span>
+        <span>© {{ site.time | date: "%Y" }} {{ site.profile.name }}</span>
       </footer>
     </section>
   </main>
 
-  <script src="{{ '/script.js' | relative_url }}"></script>
 </body>
 </html>

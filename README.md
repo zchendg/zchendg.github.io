@@ -12,6 +12,17 @@ This is a Jekyll-powered academic homepage designed for GitHub Pages at `https:/
 
 For routine updates, you usually only need to edit `index.md`.
 
+## Updating Papers
+
+Add new work at the top of **Preprints** or **Publications** in `index.md`.
+Copy an existing entry, including its `{: .venue}` line. Give the title a short,
+unique ID such as `{#multi-reward}`. Use `[multi-reward RL](#multi-reward)` in
+News to link to it. When a paper is published, move the entry to Publications
+and keep its ID so existing links still work.
+
+Check [Google Scholar](https://scholar.google.com/citations?user=byIEd5sAAAAJ)
+and the publisher or arXiv record for new versions. The list is maintained by hand.
+
 ## Markdown Editing Notes
 
 Section headings use explicit anchors so the navigation links keep working:
